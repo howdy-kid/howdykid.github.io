@@ -1,0 +1,146 @@
+/*stylesheet*/
+
+/*background start*/
+
+#background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-color: #767069;
+}
+
+/*font face start*/
+
+@font-face {
+    font-family: Jetbrains;
+    src: url(./fonts/JetBrainsMono-ExtraLight.woff2);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: JetbrainsBoldItalic;
+    src: url(./fonts/JetBrainsMono-SemiBoldItalic.woff2);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: JetbrainsBold;
+    src: url(./fonts/JetBrainsMono-SemiBold.woff2);
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: JetbrainsItalic;
+    src: url(./fonts/JetBrainsMono-ExtraLightItalic.woff2);
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+/*font face end*/
+
+/*navbar start*/
+
+.navbar {
+    flex-shrink: 0;
+    background-color: #333333;
+    overflow: hidden;
+}
+
+.navbar a {
+    color: #e89f2c;
+    float: left;
+    text-align: center;
+    padding: 20px 20px;
+    font-size: x-large;
+    font-family: JetbrainsBold;
+    text-decoration: none;
+}
+
+.navbar-right a {
+    color: #FFFFFF;
+    float: left;
+    text-align: center;
+    padding: 20px 20px;
+    text-decoration: none;
+    font-size: larger;
+    font-family: Jetbrains;
+    transform-origin: center center;
+    transition: 
+        color 0.2s ease-in,
+        font-family 0.2s ease-in,
+        transform 0.2s ease-in;
+}
+
+.navbar-right a:hover {
+    font-family: JetbrainsBold;
+    transform: scale(1.2);
+    color: #e89f2c
+}
+
+.navbar-right {
+    float: right;
+}
+
+/*navbar end*/
+
+/*center title start*/
+
+.center-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    font-size: xx-large;
+    gap: 5px;
+    font-family: JetbrainsBoldItalic;
+    pointer-events: none;
+}
+
+.center-title p {
+    font-family: Jetbrains;
+    margin: 0;
+    padding: 0;
+}
+
+.center-title h1 {
+    margin: 0;
+    padding: 0;
+
+}
+
+
+/*center title end*/
+
+/*body start*/
+
+body {
+    background-color: #767069;
+    font-family: Jetbrains;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+* {
+    color: #FFFFFF;
+}
+
+/*body end*/
