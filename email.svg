@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" id="email">
+  <path fill="#00020c" stroke="#fff" stroke-width="1.5" fill-rule="evenodd" d="m60,12c0-4.42-3.58-8-8-8H12c-4.42,0-8,3.58-8,8v40c0,4.42,3.58,8,8,8h40c4.42,0,8-3.58,8-8V12h0Z"></path>
+  <path fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round" d="M11,17h42c1.1,0,2,.9,2,2v26c0,1.1-.9,2-2,2H11c-1.1,0-2-.9-2-2V19c0-1.1.9-2 2-2Z"></path>
+  <path fill="none" stroke="#00020c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M11,19 32,35 53,19M11,46 25,34M53,46 39,34"></path>
+</svg>
