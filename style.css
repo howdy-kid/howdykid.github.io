@@ -1,0 +1,206 @@
+/*stylesheet*/
+
+/*background start*/
+
+#background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-color: #000000;
+}
+
+/*font face start*/
+
+@font-face {
+    font-family: Jetbrains;
+    src: url(../fonts/JetBrainsMono-ExtraLight.woff2);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: JetbrainsBoldItalic;
+    src: url(../fonts/JetBrainsMono-SemiBoldItalic.woff2);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: JetbrainsBold;
+    src: url(../fonts/JetBrainsMono-SemiBold.woff2);
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: JetbrainsItalic;
+    src: url(../fonts/JetBrainsMono-ExtraLightItalic.woff2);
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+/*font face end*/
+
+/*navbar start*/
+
+.navbar {
+    flex-shrink: 0;
+    outline: rgba(193, 0, 0, 0.661) solid 1px;
+    background: linear-gradient(to bottom, #000000 0%, rgba(0, 0, 0, 0.758) 70%, rgba(0, 0, 0, 0.733) 100%);
+    overflow: hidden;
+    position: relative;
+    isolation: isolate;
+}
+
+.navbar::before {
+    content: "";
+    position: absolute;
+    inset: -200px;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.18;
+    transform: scale(1);
+    background-position: center center;
+    background-size: 36px 36px;
+    background-image:
+        linear-gradient(0deg, transparent 0 35px, rgba(200, 200, 200, 0.88) 35px 36px),
+        linear-gradient(90deg, transparent 0 35px, rgba(200, 200, 200, 0.87) 35px 36px);
+}
+
+.navbar a {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    float: left;
+    text-align: center;
+    padding: 20px 20px;
+    font-size: x-large;
+    font-family: JetbrainsBold;
+    text-decoration: none;
+}
+
+.navbar-right a {
+    color: #FFFFFF;
+    float: left;
+    text-align: center;
+    padding: 20px 20px;
+    text-decoration: none;
+    font-size: larger;
+    font-family: Jetbrains;
+    transform-origin: center center;
+    transition: 
+        color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+        font-family 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar-right a:hover {
+    font-family: JetbrainsBold;
+    transform: scale(1.2);
+    color: #ff0000
+}
+
+.navbar-right {
+    float: right;
+}
+
+/*navbar end*/
+
+/*center title start*/
+
+.center-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    font-size: xxx-large;
+    gap: 5px;
+    font-family: JetbrainsBoldItalic;
+    pointer-events: none;
+}
+
+.center-title p {
+    font-family: Jetbrains;
+    margin: 0;
+    padding: 0;
+}
+
+.center-title h1 {
+    margin: 0;
+    padding: 0;
+
+}
+
+.icontray {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 50px;
+    pointer-events: auto;
+}
+
+.icontray svg {
+    width: 50px;
+    height: 50px;
+    display: block;
+    color: #ffffff;
+    transition:
+        color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.icontray svg path {
+    transition: fill 0.2s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.icontray > a {
+    width: 50px;
+    height: 50px;
+    display: block;
+    pointer-events: auto;
+}
+
+.icontray > a:hover svg {
+    transform: scale(1.2);
+}
+
+.icontray > a:hover svg path[fill="currentColor"] {
+    fill: #ff0000;
+}
+
+.icontray > a:hover svg path[stroke="currentColor"] {
+    stroke: #ff0000;
+}
+
+/*center title end*/
+
+/*body start*/
+
+body {
+    background-color: #767069;
+    font-family: Jetbrains;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+* {
+    color: #FFFFFF;
+}
+
+/*body end*/
