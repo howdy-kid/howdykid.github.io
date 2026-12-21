@@ -143,6 +143,40 @@
 
 }
 
+.center-title .flicker {
+  --neon-glow:
+    0 0 2px #fff,
+    0 0 8px #fff,
+    0 0 18px #ff3030,
+    0 0 36px #e60000;
+
+  text-shadow: var(--neon-glow);
+  animation: overflow-flicker 7s step-end infinite;
+}
+
+@keyframes flicker {
+  0%, 19%, 27%, 56%, 73%, 100% {
+    opacity: 1;
+    text-shadow: var(--neon-glow);
+  }
+
+  18%, 54%, 71% {
+    opacity: 0.18;
+    text-shadow: none;
+  }
+
+  25% {
+    opacity: 0.65;
+    text-shadow: 0 0 4px #fff, 0 0 10px #ff3030;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .center-title .flicker {
+    animation: none;
+  }
+}
+
 .icontray {
     display: flex;
     align-items: center;
