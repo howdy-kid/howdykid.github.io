@@ -6,11 +6,26 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <title>ButterOverflow</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+      .overflow-flicker {
+        animation: overflow-flicker 4s step-end infinite;
+      }
+
+      @keyframes overflow-flicker {
+        0%, 20%, 45%, 72%, 100% { opacity: 1; }
+        18%, 70% { opacity: 0.25; }
+        43% { opacity: 0.55; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .overflow-flicker { animation: none; }
+      }
+    </style>
   </head>
   <body>
     <div id="background"></div>
     <nav class="navbar">
-      <a class="website-title" href="index.html" scramble="Butter_Overflow">Butter_Overflow</a>
+      <a class="website-title" href="index.html"><span scramble="Butter_">Butter_</span><span class="overflow-flicker" scramble="Overflow">Overflow</span></a>
       <div class="navbar-right">
         <a href="index.html" scramble="Home">Home</a>
         <a href="about.html" scramble="About">About</a>
@@ -18,7 +33,7 @@
       </div>
     </nav>
     <div class="center-title">
-      <h1 scramble="Butter_Overflow">Butter_Overflow</h1>
+      <h1><span scramble="Butter_">Butter_</span><span class="overflow-flicker" scramble="Overflow">Overflow</span></h1>
       <!-- gl with editing this-->
       <div class="icontray">
         <a href="https://github.com/howdy-kid">
