@@ -144,13 +144,6 @@
 }
 
 .center-title .flicker {
-  --neon-glow:
-    0 0 2px #fff,
-    0 0 8px #fff,
-    0 0 18px #ff3030,
-    0 0 36px #e60000;
-
-  text-shadow: var(--neon-glow);
   animation: overflow-flicker 7s step-end infinite;
 }
 
