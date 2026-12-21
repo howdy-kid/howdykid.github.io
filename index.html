@@ -7,25 +7,36 @@
     <title>ButterOverflow</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
-      .overflow-flicker {
-        animation: overflow-flicker 4s step-end infinite;
+      .center-title .overflow-flicker {
+        --neon-glow: 0 0 2px #fff, 0 0 8px #fff, 0 0 18px #ff3030, 0 0 36px #e60000;
+        text-shadow: var(--neon-glow);
+        animation: overflow-flicker 7s step-end infinite;
       }
 
       @keyframes overflow-flicker {
-        0%, 20%, 45%, 72%, 100% { opacity: 1; }
-        18%, 70% { opacity: 0.25; }
-        43% { opacity: 0.55; }
+        0%, 19%, 27%, 56%, 73%, 100% {
+          opacity: 1;
+          text-shadow: var(--neon-glow);
+        }
+        18%, 54%, 71% {
+          opacity: 0.18;
+          text-shadow: none;
+        }
+        25% {
+          opacity: 0.65;
+          text-shadow: 0 0 4px #fff, 0 0 10px #ff3030;
+        }
       }
 
       @media (prefers-reduced-motion: reduce) {
-        .overflow-flicker { animation: none; }
+        .center-title .overflow-flicker { animation: none; }
       }
     </style>
   </head>
   <body>
     <div id="background"></div>
     <nav class="navbar">
-      <a class="website-title" href="index.html"><span scramble="Butter_">Butter_</span><span class="overflow-flicker" scramble="Overflow">Overflow</span></a>
+      <a class="website-title" href="index.html" scramble="Butter_Overflow">Butter_Overflow</a>
       <div class="navbar-right">
         <a href="index.html" scramble="Home">Home</a>
         <a href="about.html" scramble="About">About</a>
@@ -33,7 +44,7 @@
       </div>
     </nav>
     <div class="center-title">
-      <h1><span scramble="Butter_">Butter_</span><span class="overflow-flicker" scramble="Overflow">Overflow</span></h1>
+      <h1><span scramble="Butter_">Butter_</span><span class="overflow-flicker">Overflow</span></h1>
       <!-- gl with editing this-->
       <div class="icontray">
         <a href="https://github.com/howdy-kid">
