@@ -7,13 +7,13 @@
     <title>ButterOverflow</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <style>
-      .center-title .overflow-flicker {
+      .center-title .flicker {
         --neon-glow: 0 0 2px #fff, 0 0 8px #fff, 0 0 18px #ff3030, 0 0 36px #e60000;
         text-shadow: var(--neon-glow);
-        animation: overflow-flicker 7s step-end infinite;
+        animation: flicker 7s step-end infinite;
       }
 
-      @keyframes overflow-flicker {
+      @keyframes flicker {
         0%, 19%, 27%, 56%, 73%, 100% {
           opacity: 1;
           text-shadow: var(--neon-glow);
@@ -29,7 +29,7 @@
       }
 
       @media (prefers-reduced-motion: reduce) {
-        .center-title .overflow-flicker { animation: none; }
+        .center-title .flicker { animation: none; }
       }
     </style>
   </head>
@@ -44,8 +44,8 @@
       </div>
     </nav>
     <div class="center-title">
-      <h1><span scramble="Butter_">Butter_</span><span class="overflow-flicker">Overflow</span></h1>
-      <!-- gl with editing this-->
+      <h1><span scramble=""Butter_">Butter_</span><span class="flicker">Overflow</span></h1>
+      <!-- gl with editing this future me -->
       <div class="icontray">
         <a href="https://github.com/howdy-kid">
           <svg viewBox="0 0 64 64" role="img" aria-label="GitHub">
